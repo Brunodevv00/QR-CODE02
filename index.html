@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Colaboração Inteligente no Ambiente de Trabalho</title>
+    <style>
+      :root{
+        --bg:#f7fbf8;
+        --card:#ffffff;
+        --accent:#1f9a58; /* verde */
+        --text:#0f1720;
+        --muted:#4b5563;
+        --radius:16px;
+        --max:920px;
+        font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      }
+      *{box-sizing:border-box}
+      body{margin:0; background:linear-gradient(180deg,var(--bg),#eef7f3); color:var(--text); -webkit-font-smoothing:antialiased}
+      .wrap{max-width:var(--max); margin:40px auto; padding:28px}
+
+      header{display:flex;gap:22px;align-items:center}
+      .brand{flex:1}
+      h1{margin:0;font-size:28px;line-height:1.05;color:var(--text)}
+      p.lead{margin-top:10px;color:var(--muted);font-size:15px}
+
+      .icon{width:86px;height:86px;border-radius:14px;background:rgba(31,154,88,0.08);display:flex;align-items:center;justify-content:center}
+      .icon svg{width:46px;height:46px;stroke:var(--accent);stroke-width:2;fill:none}
+
+      main{margin-top:24px;display:grid;grid-template-columns:1fr;gap:18px}
+      section.card{background:var(--card);padding:18px;border-radius:var(--radius);box-shadow:0 6px 18px rgba(10,20,15,0.06)}
+      section.card h2{margin:0 0 8px 0;color:var(--accent);font-size:18px}
+      ul.clean{margin:0;padding-left:18px;color:var(--text);line-height:1.6}
+      ul.clean li{margin-bottom:8px}
+
+      .checks li::marker{color:var(--accent)}
+      .tips{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+
+      footer{margin-top:22px;padding:18px;border-radius:12px;background:linear-gradient(90deg,var(--accent),#28b36a);color:white;text-align:center}
+
+      /* responsive */
+      @media (min-width:720px){
+        h1{font-size:36px}
+        main{grid-template-columns:1fr 360px}
+        .sidebar{position:sticky;top:28px;height:max-content}
+        .tips{grid-template-columns:1fr}
+      }
+
+      @media (max-width:420px){
+        .wrap{padding:16px;margin:16px}
+        h1{font-size:22px}
+      }
+
+      /* small utility */
+      .muted{color:var(--muted);font-size:14px}
+      .green-check{color:var(--accent);font-weight:600}
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <div class="brand">
+          <h1>Colaboração Inteligente no Ambiente de Trabalho</h1>
+          <p class="lead">Colaborar é construir juntos: mais ideias, mais resultados, mais crescimento para todos.</p>
+        </div>
+        <div class="icon" aria-hidden>
+          <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 12c1.657 0 3-1.343 3-3S13.657 6 12 6s-3 1.343-3 3 1.343 3 3 3z"/>
+            <path d="M21 20c0-2.761-2.239-5-5-5h-1"/>
+            <path d="M8 15c-2.761 0-5 2.239-5 5"/>
+            <path d="M17 8c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3z"/>
+          </svg>
+        </div>
+      </header>
+
+      <main>
+        <div>
+          <section class="card">
+            <h2>Por que colaborar?</h2>
+            <ul class="clean">
+              <li>Aumenta a eficiência e a inovação.</li>
+              <li>Fortalece a comunicação e os relacionamentos.</li>
+              <li>Gera melhores resultados para todos.</li>
+            </ul>
+          </section>
+
+          <section class="card" style="margin-top:12px">
+            <h2>Boas Práticas de Colaboração</h2>
+            <ul class="clean checks">
+              <li><span class="green-check">✔</span> Escute com atenção – Pratique escuta ativa, evitando interrupções.</li>
+              <li><span class="green-check">✔</span> Comunique-se com clareza – Seja objetivo e evite ruídos na mensagem.</li>
+              <li><span class="green-check">✔</span> Compartilhe conhecimento – Ensine e aprenda com os colegas.</li>
+              <li><span class="green-check">✔</span> Reconheça contribuições – Valorize o trabalho do time.</li>
+              <li><span class="green-check">✔</span> Resolva conflitos de forma construtiva – Foco no problema, não na pessoa.</li>
+            </ul>
+          </section>
+
+          <section class="card" style="margin-top:12px">
+            <h2>Comunicação Eficaz</h2>
+            <ul class="clean">
+              <li>Prefira conversas diretas para evitar mal-entendidos.</li>
+              <li>Use feedback construtivo: Fato → Impacto → Sugestão.</li>
+              <li>Adapte sua linguagem ao público (clareza é essencial!).</li>
+            </ul>
+          </section>
+
+          <section class="card" style="margin-top:12px">
+            <h2>Atitude Sustentável na Colaboração</h2>
+            <ul class="clean">
+              <li>♻ Planeje reuniões objetivas para evitar perda de tempo.</li>
+              <li>♻ Utilize recursos digitais para reduzir papel.</li>
+              <li>♻ Pense no impacto das decisões para toda a equipe.</li>
+            </ul>
+          </section>
+        </div>
+
+        <aside class="sidebar">
+          <section class="card">
+            <h2>Dicas para Fortalecer a Equipe</h2>
+            <ul class="clean">
+              <li>✅ Participe ativamente das reuniões.</li>
+              <li>✅ Ajude colegas quando possível.</li>
+              <li>✅ Aceite ideias diferentes das suas.</li>
+              <li>✅ Use ferramentas colaborativas (ex.: Trello, Teams).</li>
+            </ul>
+          </section>
+
+          <section class="card" style="margin-top:12px">
+            <h2>Mensagem Final</h2>
+            <p class="muted">“Colaborar é construir juntos: mais ideias, mais resultados, mais crescimento para todos.”</p>
+          </section>
+        </aside>
+      </main>
+
+      <footer>
+        <div>Colaborar é construir juntos — mais ideias, mais resultados, mais crescimento para todos.</div>
+      </footer>
+    </div>
+  </body>
+</html>
